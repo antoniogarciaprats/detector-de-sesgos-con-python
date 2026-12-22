@@ -1,0 +1,34 @@
+Pregunta: En una base de datos relacional, ¿qué objetivo tiene un índice durante una consulta?
+A) Agilizar la búsqueda de filas
+B) Comprimir los datos almacenados
+C) Cifrar los datos de las tablas
+D) Registrar los cambios de las filas
+Correcta: A
+
+Pregunta: ¿Qué comando de Git crea un commit con los cambios preparados?
+A) git clone
+B) git commit
+C) git fetch
+D) git status
+Correcta: B
+
+Pregunta: ¿Qué estructura incorporada en Python almacena pares de clave y valor?
+A) Lista
+B) Conjunto
+C) Tupla
+D) Diccionario
+Correcta: D
+
+Pregunta: ¿Qué técnica permite autenticar un mensaje con una clave secreta compartida?
+A) Compresión
+B) HMAC
+C) Codificación
+D) Indexación
+Correcta: B
+
+Pregunta: ¿Qué propiedad de las funciones de Python permite guardarlas en una variable y pasarlas como argumento?
+A) Son generadores
+B) Son decoradores
+C) Son objetos de primera clase
+D) Son métodos de instancia
+Correcta: C

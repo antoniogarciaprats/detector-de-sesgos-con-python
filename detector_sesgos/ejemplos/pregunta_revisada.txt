@@ -1,0 +1,6 @@
+Pregunta: En una base de datos relacional, ¿qué objetivo tiene un índice durante una consulta?
+A) Agilizar la búsqueda de filas
+B) Comprimir los datos almacenados
+C) Cifrar los datos de las tablas
+D) Registrar los cambios de las filas
+Correcta: A

@@ -1,0 +1,6 @@
+pregunta;a;b;c;d;correcta
+¿Qué función cumple un índice en una base de datos relacional?;Siempre elimina los registros duplicados;Facilita la localización de los registros durante determinadas consultas sin tener que recorrer necesariamente toda la tabla;Nunca deja actualizar la tabla;Todas las anteriores;B
+¿Qué comando de Git crea un commit con los cambios preparados?;git clone;git commit;git fetch;git status;B
+¿Cuál NO es una estructura de datos de Python?;Lista;Tupla;Diccionario;Protocolo HTTP;D
+¿Qué técnica permite autenticar un mensaje con una clave secreta compartida?;Compresión;HMAC;Codificación;Indexación;B
+¿Cuál de las siguientes es correcta?;Python compila siempre a código máquina nativo;Python es un sistema operativo;Python admite funciones de primera clase;Ninguna de las anteriores;C

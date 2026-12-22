@@ -1,0 +1,6 @@
+Pregunta: ¿Qué función cumple un índice en una base de datos relacional?
+A) Siempre elimina los registros duplicados
+B) Facilita la localización de los registros durante determinadas consultas sin tener que recorrer necesariamente toda la tabla
+C) Nunca deja actualizar la tabla
+D) Todas las anteriores
+Correcta: B

@@ -1,0 +1,23 @@
+REVISOR DE TESTS | Python 3.10+
+==============================
+
+1. Descomprime este paquete en una carpeta.
+2. Abre un terminal dentro de ella.
+3. Ejecuta:
+    python revisor_test.py ejemplo_test.txt -o mi_informe.txt
+    python revisor_test.py ejemplo_test.csv -o mi_informe_csv.txt
+    python revisor_test.py ejemplo_revisado.txt -o mi_informe_revisado.txt
+4. Comprueba las pruebas:
+    python -m unittest -v test_revisor.py
+
+En Linux puede ser necesario utilizar python3; en Windows, py.
+No requiere pip ni acceso a Internet. El informe contiene las claves:
+no lo distribuyas al alumnado antes de la prueba.
+
+CSV: campos pregunta,a,b,c,d,correcta. Coma o punto y coma; UTF-8.
+TXT: Pregunta:, A), B), C), D), Correcta:. Un campo por línea.
+La clave debe ser A, B, C o D. No incluye evaluación psicométrica
+con datos reales ni verifica la verdad de las alternativas.
+
+Los umbrales son heurísticos. Los avisos requieren revisión docente.
+El programa no reescribe el examen ni promete eliminar todos los sesgos.

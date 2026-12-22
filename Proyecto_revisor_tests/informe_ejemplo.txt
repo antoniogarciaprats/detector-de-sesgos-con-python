@@ -1,0 +1,91 @@
+AUDITORÍA DE TESTS | Revisión previa a la aplicación
+
+Ítems: 5 | Con avisos: 4 | Avisos: 11
+Los avisos son indicadores de revisión, no sesgos demostrados.
+No estiman la probabilidad real de que un alumno acierte.
+
+DISTRIBUCIÓN DE CLAVES
+A: 0 (0.0%)
+B: 3 (60.0%)
+C: 1 (20.0%)
+D: 1 (20.0%)
+Referencia uniforme: 25 % por letra, no una cuota obligatoria.
+Mayor diferencia respecto al 25 %: 35.0 pp.
+Muestra corta: interpreta las frecuencias con especial cautela.
+Secuencia: BBDBC
+Las rachas pueden surgir por azar. No fuerces alternancias. Reordena solo cuando el significado lo permita.
+
+LONGITUD: COMPROBACIÓN DESCRIPTIVA
+Clave = alternativa única más larga: 2/4 (50.0%); empates excluidos: 1.
+25 % es la referencia bajo elección uniforme independiente; la frecuencia observada no predice otro examen.
+
+RESUMEN POR TIPO
+- Absolutos: 5
+- Comodín: 2
+- Longitud: 1
+- Eco léxico: 1
+- Negación: 1
+- Enunciado genérico: 1
+
+DETALLE POR ÍTEM
+
+Ítem 1: ¿Qué función cumple un índice en una base de datos relacional?
+  A) Siempre elimina los registros duplicados
+  B) Facilita la localización de los registros durante determinadas consultas sin tener que recorrer necesariamente toda la tabla [CLAVE]
+  C) Nunca deja actualizar la tabla
+  D) Todas las anteriores
+  - Longitud [Pista potencial]: B: 124 caracteres; media distractores: 30.0.
+    Acción: Acorta la clave o mueve el contexto común al enunciado; da a las cuatro opciones detalle comparable.
+  - Absolutos [Pista potencial]: A: siempre; clave sin absolutos.
+    Acción: Sustituye el absoluto innecesario por una alternativa plausible; conserva los absolutos que sean verdaderos por definición.
+  - Absolutos [Pista potencial]: C: nunca; clave sin absolutos.
+    Acción: Sustituye el absoluto innecesario por una alternativa plausible; conserva los absolutos que sean verdaderos por definición.
+  - Absolutos [Pista potencial]: D: todas; clave sin absolutos.
+    Acción: Sustituye el absoluto innecesario por una alternativa plausible; conserva los absolutos que sean verdaderos por definición.
+  - Comodín [Pista / claridad]: D: Todas las anteriores
+    Acción: Escribe una alternativa concreta e independiente; redefine la pregunta si es necesario.
+
+Ítem 2: ¿Qué comando de Git crea un commit con los cambios preparados?
+  A) git clone
+  B) git commit [CLAVE]
+  C) git fetch
+  D) git status
+  - Eco léxico [Pista potencial]: Solo B comparte prefijos: commit.
+    Acción: Reformula la pista o emplea terminología técnica comparable en todas las alternativas.
+
+Ítem 3: ¿Cuál NO es una estructura de datos de Python?
+  A) Lista
+  B) Tupla
+  C) Diccionario
+  D) Protocolo HTTP [CLAVE]
+  - Negación [Claridad]: Marcador: NO.
+    Acción: Formula en positivo si conserva el objetivo; si no, destaca el marcador negativo y evita dobles negaciones.
+
+Ítem 4: ¿Qué técnica permite autenticar un mensaje con una clave secreta compartida?
+  A) Compresión
+  B) HMAC [CLAVE]
+  C) Codificación
+  D) Indexación
+  Sin avisos automáticos; requiere revisión docente.
+
+Ítem 5: ¿Cuál de las siguientes es correcta?
+  A) Python compila siempre a código máquina nativo
+  B) Python es un sistema operativo
+  C) Python admite funciones de primera clase [CLAVE]
+  D) Ninguna de las anteriores
+  - Absolutos [Pista potencial]: A: siempre; clave sin absolutos.
+    Acción: Sustituye el absoluto innecesario por una alternativa plausible; conserva los absolutos que sean verdaderos por definición.
+  - Absolutos [Pista potencial]: D: ninguna; clave sin absolutos.
+    Acción: Sustituye el absoluto innecesario por una alternativa plausible; conserva los absolutos que sean verdaderos por definición.
+  - Comodín [Pista / claridad]: D: Ninguna de las anteriores
+    Acción: Escribe una alternativa concreta e independiente; redefine la pregunta si es necesario.
+  - Enunciado genérico [Claridad]: ¿Cuál de las siguientes es correcta?
+    Acción: Expresa el problema completo y el criterio de respuesta en el enunciado.
+
+REVISIÓN DOCENTE OBLIGATORIA
+- Valida la clave y la exactitud de todos los distractores.
+- Comprueba concordancia gramatical, plausibilidad, ambigüedad, solapamientos semánticos y pistas cruzadas no literales.
+- Respeta el orden lógico de opciones numéricas o cronológicas.
+- Verifica que las correcciones conservan objetivo y dificultad prevista.
+- Pilota el test y analiza dificultad, discriminación, distractores y fiabilidad con respuestas reales; aquí no se calculan.
+- Protege este informe: incluye las claves del examen.
